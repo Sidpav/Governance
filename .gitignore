@@ -1,0 +1,25 @@
+# Secrets and local configuration
+.streamlit/secrets.toml
+.env
+config/app_config.local.json
+
+# Local runtime data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+*.pdf
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
